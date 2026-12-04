@@ -1,16 +1,26 @@
-## Hi there 👋
+### Hi, I'm Minal Bisen 👋
 
-<!--
-**minalbisen2722-prog/minalbisen2722-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. in Computer Science (RTMNU) | Focused on **Data Analytics**, **Data Science**, and **Generative AI**.  
+I enjoy turning raw data into clear insights, interactive dashboards, and practical analytical solutions.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🛠️ Tools & Technologies
+* **Analytics & Programming:** Python (`pandas`, `NumPy`, `Matplotlib`), SQL (`MySQL`), Microsoft Excel
+* **BI & Data Visualization:** Power BI (Power Query, DAX, interactive reports & drill-throughs), Tableau
+* **Workflow & Tools:** Jupyter Notebooks / VS Code, Git, GitHub
+
+---
+
+#### 📊 Featured Work
+* **Foreign Export Business Analysis (Power BI):** Multi-page dashboard covering executive KPIs, global markets, product/customer performance, and logistics profitability.
+* **Retail Sales Dashboard (Power BI):** Interactive report tracking sales KPIs, category & demographic breakdowns, and monthly trends.
+* **Customer Insights & Interactive Reporting (Power BI):** Report featuring slicers, bookmarks, and drill-through views for deeper exploration.
+* **Data Analytics & Simulation Work:** Hands-on analytical exercises, notebooks, and virtual simulations.
+
+---
+
+#### 🌱 Currently Focused On
+* Building end-to-end **Data Analytics & Data Science** projects with **Generative AI** workflows
+* Strengthening SQL, Python data manipulation, and dashboard storytelling
+ 
