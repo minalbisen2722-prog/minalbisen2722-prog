@@ -23,4 +23,10 @@ I enjoy turning raw data into clear insights, interactive dashboards, and practi
 #### 🌱 Currently Focused On
 * Building end-to-end **Data Analytics & Data Science** projects with **Generative AI** workflows
 * Strengthening SQL, Python data manipulation, and dashboard storytelling
+
+
+#### 📫 Connect With Me
+* **LinkedIn:** [https://www.linkedin.com/in/
+minal-bisen-858177444]
+* **Email:** [minalbisen2722@gmail.com]
  
